@@ -1,0 +1,10 @@
+* {
+  margin: 0px;
+  padding: 0px;
+}
+.max-w-md {
+  max-width: 37rem;
+}
+.card-h{
+  height: 72vh;
+}
